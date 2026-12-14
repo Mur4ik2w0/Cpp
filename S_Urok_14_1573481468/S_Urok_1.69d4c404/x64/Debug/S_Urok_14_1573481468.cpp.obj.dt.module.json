@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "S_Urok_1.69d4c404\\x64\\Debug\\S_Urok_14_1573481468.obj",
+            "outputs": [
+                "S_Urok_1.69d4c404\\x64\\Debug\\S_Urok_14_1573481468.cpp.obj.dt.module.json",
+                "S_Urok_1.69d4c404\\x64\\Debug\\S_Urok_14_1573481468.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
