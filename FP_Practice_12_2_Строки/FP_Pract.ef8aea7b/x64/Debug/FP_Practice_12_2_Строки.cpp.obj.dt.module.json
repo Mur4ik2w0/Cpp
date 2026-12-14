@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FP_Pract.ef8aea7b\\x64\\Debug\\FP_Practice_12_2_Строки.obj",
+            "outputs": [
+                "FP_Pract.ef8aea7b\\x64\\Debug\\FP_Practice_12_2_Строки.cpp.obj.dt.module.json",
+                "FP_Pract.ef8aea7b\\x64\\Debug\\FP_Practice_12_2_Строки.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
