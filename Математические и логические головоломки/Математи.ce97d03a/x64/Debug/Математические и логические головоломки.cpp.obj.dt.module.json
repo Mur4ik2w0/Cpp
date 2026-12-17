@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Математи.ce97d03a\\x64\\Debug\\Математические и логические головоломки.cpp.obj.dt.obj",
+            "outputs": [
+                "Математи.ce97d03a\\x64\\Debug\\Математические и логические головоломки.cpp.obj.dt.module.json",
+                "Математи.ce97d03a\\x64\\Debug\\Математические и логические головоломки.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
