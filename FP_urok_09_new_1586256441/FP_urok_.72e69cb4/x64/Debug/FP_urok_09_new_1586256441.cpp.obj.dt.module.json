@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FP_urok_.72e69cb4\\x64\\Debug\\FP_urok_09_new_1586256441.cpp.obj.dt.obj",
+            "outputs": [
+                "FP_urok_.72e69cb4\\x64\\Debug\\FP_urok_09_new_1586256441.cpp.obj.dt.module.json",
+                "FP_urok_.72e69cb4\\x64\\Debug\\FP_urok_09_new_1586256441.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
