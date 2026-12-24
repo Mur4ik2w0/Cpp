@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\y2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39079FD9-86D5-4C69-A93C-CEEABACE3E5C}|y2.vcxproj|C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\y2\\y2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{39079FD9-86D5-4C69-A93C-CEEABACE3E5C}|y2.vcxproj|solutionrelative:y2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "y2.cpp",
+              "DocumentMoniker": "C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\y2\\y2.cpp",
+              "RelativeDocumentMoniker": "y2.cpp",
+              "ToolTip": "C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\y2\\y2.cpp",
+              "RelativeToolTip": "y2.cpp",
+              "ViewState": "AgIAAHgAAAAAAAAAAADwv60AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-24T19:59:51.218Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
