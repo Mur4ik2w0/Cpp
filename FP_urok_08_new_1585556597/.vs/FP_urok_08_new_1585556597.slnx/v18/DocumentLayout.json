@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\FP_urok_08_new_1585556597\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{047965DF-6820-4F28-A7FA-FB2D157E5963}|FP_urok_08_new_1585556597.vcxproj|C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\FP_urok_08_new_1585556597\\FP_urok_08_new_1585556597.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{047965DF-6820-4F28-A7FA-FB2D157E5963}|FP_urok_08_new_1585556597.vcxproj|solutionrelative:FP_urok_08_new_1585556597.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FP_urok_08_new_1585556597.cpp",
+              "DocumentMoniker": "C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\FP_urok_08_new_1585556597\\FP_urok_08_new_1585556597.cpp",
+              "RelativeDocumentMoniker": "FP_urok_08_new_1585556597.cpp",
+              "ToolTip": "C:\\Users\\mur4i\\Documents\\GitHub\\Cpp\\FP_urok_08_new_1585556597\\FP_urok_08_new_1585556597.cpp",
+              "RelativeToolTip": "FP_urok_08_new_1585556597.cpp",
+              "ViewState": "AgIAALoAAAAAAAAAAADwv+4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-24T18:12:14.351Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
